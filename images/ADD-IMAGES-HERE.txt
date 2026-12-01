@@ -1,0 +1,7 @@
+Add your five images to this folder using these exact filenames:
+hero.jpg
+menu-original.jpg
+menu-crispy.jpg
+menu-share.jpg
+experience.jpg
+The website will display each image automatically. JPG or JPEG is recommended. If you use PNG or WebP, update the matching file extension in index.html.
